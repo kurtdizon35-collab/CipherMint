@@ -1,0 +1,9 @@
+out/
+*.class
+*.vault
+*.dvault
+*.dvault.lock
+*.exambank
+*.exambank.lock
+.exam-bank/
+data/
